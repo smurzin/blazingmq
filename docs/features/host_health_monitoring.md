@@ -71,8 +71,8 @@ health. A suspended queue behaves in the following ways:
 
 * **Consumers**: The queue is configured to receive no further messages from
   the broker (`maxUnconfirmedMessages := 0; maxUnconfirmedBytes := 0;
-  consumerPriority := INT_MIN`). Any previously received CONFIRM messages can
-  still be sent.  can still be sent.
+  consumerPriority := INT_MIN`). Any previously received messages can still be
+  processed.
 
 * **Producers**: Attempts to pack messages targeting a suspended queue will be
   rejected by `bmqa::MessageEventBuilder::pack()`. Clients may still attempt to
